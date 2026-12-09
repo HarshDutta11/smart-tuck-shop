@@ -1,0 +1,71 @@
+/* ==========================================================================
+   Smart Tuck Shop Portal — Boutique Editorial Studio Tokens
+   ========================================================================== */
+
+:root {
+  /* Gallery Canvas & Pure White Framed Containers */
+  --bg-gallery: #F5F2EB;        /* Warm editorial gallery backdrop */
+  --bg-canvas: #FFFFFF;         /* Pure white framed container surface */
+  --bg-surface: #FFFFFF;        /* Pure white section card */
+  --bg-surface-alt: #FAF8F4;    /* Subtle paper tint inside framed tables */
+  --bg-surface-hover: #F1ECE3;
+
+  --ink-primary: #1F1D1B;       /* Deep charcoal editorial ink */
+  --ink-secondary: #4A4641;     /* Crisp dark-gray body ink */
+  --ink-muted: #706A62;         /* Warm muted caption ink */
+
+  --frame-border: #2A2623;      /* Crisp 1.5px editorial section frame */
+  --border-hairline: #E2DDD3;   /* Subtle table divider */
+  --border-strong: #2A2623;
+
+  /* Solid-Filled Earthy Pastel Surfaces (Borderless Cards) */
+  --pastel-olive: #D6D3B9;      /* Warm Olive / Sage Tan */
+  --pastel-blush: #E6CEC0;      /* Soft Terracotta / Clay Blush */
+  --pastel-slate: #CEDCE6;      /* Dusty Slate Blue */
+  --pastel-butter: #EBE2CC;     /* Warm Sand / Butter Cream */
+
+  /* Tactile Clay & Studio Backdrop Accents */
+  --clay-accent: #B87352;       /* Warm terracotta/clay duotone icons */
+  --studio-espresso: #231712;   /* Deep espresso studio showcase backdrop */
+  --studio-terracotta: #7A442E; /* Rich terracotta studio showcase backdrop */
+
+  /* Semantic Text & Pill Tokens */
+  --sage-bg: #D6D3B9;
+  --sage-ink: #273422;
+  --sage-border: #B9B596;
+
+  --apricot-bg: #E6CEC0;
+  --apricot-ink: #6D2E18;
+  --apricot-border: #D2B19F;
+
+  --sky-bg: #CEDCE6;
+  --sky-ink: #1F394D;
+  --sky-border: #AFC3D2;
+
+  --butter-bg: #EBE2CC;
+  --butter-ink: #5D4311;
+  --butter-border: #D4C8AA;
+
+  /* Typography */
+  --font-serif: 'Playfair Display', 'Instrument Serif', Georgia, 'Times New Roman', serif;
+  --font-display: 'DM Sans', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-body: 'DM Sans', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Cascadia Mono', 'Consolas', monospace;
+
+  /* Radii & Generous Editorial Spacing */
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-pill: 999px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 18px;
+  --space-5: 24px;
+  --space-6: 34px;
+  --space-8: 44px;
+
+  --max-width: 1280px;
+}
